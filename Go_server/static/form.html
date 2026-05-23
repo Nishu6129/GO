@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Go Server Form</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="/static/styles.css">
+        <script src="/static/scripts.js"></script>
+    </head>
+    <body>
+        <h1>Submit Your Information</h1>
+        <form action="/form" method="post">
+            <label >Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            <label >Address:</label><br>
+            <input type="email" id="email" name="address" required><br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>
